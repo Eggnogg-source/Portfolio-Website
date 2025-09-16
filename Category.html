@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Video Portfolio - Explore Chris's work in video editing, VFX, 3D modeling, graphic design, and software design">
+    <meta name="keywords" content="video portfolio, video editing, VFX, 3D modeling, graphic design, software design, creative work">
+    <meta name="author" content="Chris">
+    <title>Portfolio - Videos</title>
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="style.css" as="style">
+    <link rel="preload" href="images/translogo.png" as="image">
+    <link rel="preload" href="images/CategorySelect.mp4" as="video">
+    <link rel="preload" href="images/waveBackground.mp4" as="video">
+    
+    <!-- Stylesheets -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/translogo.png">
+</head>
+<body>
+    <!-- Background Videos -->
+    <div class="background-videos">
+        <video class="wave-background" autoplay muted loop playsinline preload="metadata">
+            <source src="images/waveBackground.mp4" type="video/mp4">
+            <!-- Fallback for browsers that don't support video -->
+            <p>Your browser doesn't support HTML5 video.</p>
+        </video>
+        <video class="category-background" autoplay muted loop playsinline preload="metadata">
+            <source src="images/CategorySelect.mp4" type="video/mp4">
+            <!-- Fallback for browsers that don't support video -->
+            <p>Your browser doesn't support HTML5 video.</p>
+        </video>
+    </div>
+
+    <!-- Navigation Sidebar -->
+    <nav class="sidebar" role="navigation" aria-label="Main navigation">
+        <div class="logo-container">
+            <img src="images/translogo.png" alt="Chris Portfolio Logo" class="logo" width="60" height="60">
+        </div>
+        
+        <ul class="nav-menu" role="menubar">
+            <li class="nav-item" role="none">
+                <span class="menu-indicator" aria-hidden="true"></span>
+                <a href="index.html" class="nav-link" role="menuitem">home</a>
+            </li>
+            <li class="nav-item active" role="none">
+                <span class="menu-indicator" aria-hidden="true"></span>
+                <a href="Category.html" class="nav-link" role="menuitem" aria-current="page">videos</a>
+            </li>
+            <li class="nav-item" role="none">
+                <span class="menu-indicator" aria-hidden="true"></span>
+                <a href="About.html" class="nav-link" role="menuitem">about</a>
+            </li>
+            <li class="nav-item" role="none">
+                <span class="menu-indicator" aria-hidden="true"></span>
+                <a href="Contact.html" class="nav-link" role="menuitem">contact</a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Category Cover Menu -->
+    <section class="category-cover-menu" id="categoryCoverMenu" role="region" aria-label="Video category selection">
+        <article class="category-cover active" data-category="editing" style="background-image: url('images/video-editing-bg.jpg');" role="button" tabindex="0" aria-label="Video Editing category">
+            <div class="cover-content">
+                <h2 class="cover-title">Video Editing</h2>
+                <p class="cover-description">Master the art of video editing with professional techniques and creative workflows.</p>
+                <div class="cover-thumbnail" aria-hidden="true">
+                    <div class="play-button"></div>
+                </div>
+            </div>
+        </article>
+        
+        <article class="category-cover" data-category="vfx" style="background-image: url('images/VFX.jpg');" role="button" tabindex="0" aria-label="VFX category">
+            <div class="cover-content">
+                <h2 class="cover-title">VFX</h2>
+                <p class="cover-description">Create stunning visual effects and bring your creative visions to life.</p>
+                <div class="cover-thumbnail" aria-hidden="true">
+                    <div class="play-button"></div>
+                </div>
+            </div>
+        </article>
+        
+        <article class="category-cover" data-category="3d" style="background-image: url('images/3dModeling.jpg');" role="button" tabindex="0" aria-label="3D Modeling and Animation category">
+            <div class="cover-content">
+                <h2 class="cover-title">3D Modeling/Animation</h2>
+                <p class="cover-description">Build and animate 3D worlds with professional modeling and animation techniques.</p>
+                <div class="cover-thumbnail" aria-hidden="true">
+                    <div class="play-button"></div>
+                </div>
+            </div>
+        </article>
+        
+        <article class="category-cover" data-category="graphic" style="background-image: url('images/GraphicDesign.jpg');" role="button" tabindex="0" aria-label="Graphic Design category">
+            <div class="cover-content">
+                <h2 class="cover-title">Graphic Design</h2>
+                <p class="cover-description">Design compelling visuals and master the principles of effective graphic design.</p>
+                <div class="cover-thumbnail" aria-hidden="true">
+                    <div class="play-button"></div>
+                </div>
+            </div>
+        </article>
+        
+        <article class="category-cover" data-category="software" style="background-image: url('images/SoftWareDesign.jpg');" role="button" tabindex="0" aria-label="Software Design category">
+            <div class="cover-content">
+                <h2 class="cover-title">Software Design</h2>
+                <p class="cover-description">Create intuitive user interfaces and exceptional user experiences.</p>
+                <div class="cover-thumbnail" aria-hidden="true">
+                    <div class="play-button"></div>
+                </div>
+            </div>
+        </article>
+    </section>
+
+    <!-- Main Content Area -->
+    <main class="main-content category-content" role="main">
+        <!-- Back to Menu Button -->
+        <div class="back-to-menu">
+            <button class="back-btn" id="backToMenuBtn" aria-label="Return to category selection">← Back to Categories</button>
+        </div>
+
+        <!-- Video Content Area -->
+        <section class="video-content-area" aria-labelledby="featured-video-title">
+            <!-- Featured Video -->
+            <article class="featured-video">
+                <h2 id="featured-video-title" class="section-title">Now Playing : <span class="video-title">Chroma Keying</span></h2>
+                <p class="video-description">
+                    Chroma Keying lets you replace a color in a video with another video. It's great for special effects or changing backgrounds. You need a solid color background, good lighting, and a software program. Chroma Keying can make your videos awesome, but it takes skill and practice.
+                </p>
+                <div class="video-player main-video" role="button" tabindex="0" aria-label="Play Chroma Keying video">
+                    <div class="play-button" aria-hidden="true"></div>
+                </div>
+            </article>
+
+            <!-- Video Scroll Area -->
+            <aside class="video-scroll-area" aria-label="Video playlist">
+                <div class="scroll-controls">
+                    <button class="scroll-btn scroll-up" aria-label="Scroll up in video list">↑</button>
+                    <button class="scroll-btn scroll-down" aria-label="Scroll down in video list">↓</button>
+                </div>
+                <div class="video-list" role="list" aria-label="Video playlist">
+                    <article class="video-item" role="listitem" tabindex="0" aria-label="Finding the Perfect Font video">
+                        <div class="video-thumbnail" aria-hidden="true">
+                            <div class="play-button"></div>
+                        </div>
+                        <div class="video-info">
+                            <h4 class="video-item-title">Finding the Perfect Font</h4>
+                            <p class="video-item-desc">Typography fundamentals for designers</p>
+                        </div>
+                    </article>
+                    <article class="video-item" role="listitem" tabindex="0" aria-label="Color Theory Basics video">
+                        <div class="video-thumbnail" aria-hidden="true">
+                            <div class="play-button"></div>
+                        </div>
+                        <div class="video-info">
+                            <h4 class="video-item-title">Color Theory Basics</h4>
+                            <p class="video-item-desc">Understanding color relationships</p>
+                        </div>
+                    </article>
+                    <article class="video-item" role="listitem" tabindex="0" aria-label="Motion Graphics video">
+                        <div class="video-thumbnail" aria-hidden="true">
+                            <div class="play-button"></div>
+                        </div>
+                        <div class="video-info">
+                            <h4 class="video-item-title">Motion Graphics</h4>
+                            <p class="video-item-desc">Creating dynamic visual content</p>
+                        </div>
+                    </article>
+                    <article class="video-item" role="listitem" tabindex="0" aria-label="Audio Editing video">
+                        <div class="video-thumbnail" aria-hidden="true">
+                            <div class="play-button"></div>
+                        </div>
+                        <div class="video-info">
+                            <h4 class="video-item-title">Audio Editing</h4>
+                            <p class="video-item-desc">Professional audio techniques</p>
+                        </div>
+                    </article>
+                </div>
+            </aside>
+        </section>
+
+        <!-- Category Indicator -->
+        <nav class="category-indicator" role="navigation" aria-label="Category navigation">
+            <button class="nav-arrow left-arrow" aria-label="Previous category">‹</button>
+            <span class="category-label">category:</span>
+            <span class="category-name" aria-live="polite">EDITING</span>
+            <button class="nav-arrow right-arrow" aria-label="Next category">›</button>
+        </nav>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
